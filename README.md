@@ -14,3 +14,4 @@ C:\Users\user\.ssh
 2026.12.4 week12
 [Electronic Markets
 The International Journal on Networked Business]
+(https://www.springernature.com/de/authors/campaigns/latex-author-support/see-where-our-services-will-take-you/18782940)
