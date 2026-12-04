@@ -5,7 +5,7 @@
 
 建立金鑰指令
 ```
-ssh-keygen -t ed25519 -C"413631465@365.tku.edu.tw"
+ssh-keygen -t ed25519 -C"413631465@o365.tku.edu.tw"
 B130 電腦金鑰目錄
 ```
 C:\Users\user\.ssh
