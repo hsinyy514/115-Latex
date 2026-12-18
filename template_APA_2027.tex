@@ -60,18 +60,6 @@
 \usepackage{xeCJK}
 \setCJKmainfont{Microsoft JhengHei}
 \microtypesetup{disable}
-\usepackage{listings}
-\lstdefinestyle{tkuCode}{
-  basicstyle=\ttfamily\small,
-  numbers=left,
-  numberstyle=\tiny,
-  numbersep=8pt,
-  frame=single,
-  breaklines=true,
-  columns=fullflexible,
-  xleftmargin=2em,
-  framexleftmargin=1.5em
-}
 
 %=================================================================
 % Please use the following mathematics environments: Theorem, Lemma, Corollary, Proposition, Characterization, Property, Problem, Example, Hypothesis, Remark, Definition, Notation, Assumption
@@ -99,7 +87,7 @@
 \affiliation{2}{淡江大學資訊管理學系；413630806@o365.tku.edu.tw}}
 
 % Contact information of the corresponding author
-\corres{Correspondence: 413630806@o365.tku.edu.tw}
+\corres{Correspondence: 413630806@o365.tku.edu.tw; Tel.: (optional; include country code) +xx-xxxx-xxx-xxxx (陳書晴)}
 
 % Current address and/or shared authorship
 %\firstnote{Current address: Affiliation.}  
@@ -114,75 +102,123 @@
 %\conference{} % An extended version of a conference paper
 
 % Abstract (Do not insert blank lines, i.e. \\) 
-\abstract{停車場車位管理系統旨在降低尋找停車位的時間並提升停車場資源利用率。本研究採用車位狀態資料庫、使用者介面與後端服務進行系統設計，並以車位即時佈建、入出場紀錄及車位查詢為主要功能。研究建立車位狀態轉換機制，將空置、占用及預約狀態納入管理流程，以避免重複占用與資料不一致。本專題亦提供市場焦點表格範例及系統流程圖示，驗證介面與資料處理方法之可行性。結果顯示，此系統可縮短使用者定位車位的時間並提供管理者即時掌握場區狀態。未來可結合感測器、攝影機及手機通知，進一步提升自動化與即時性。}
+\abstract{A single paragraph of about 200 words maximum. For research articles, abstracts should give a pertinent overview of the work. We strongly encourage authors to use the following style of structured abstracts, but without headings: (1) Background: Place the question addressed in a broad context and highlight the purpose of the study. (2) Methods: Briefly describe the main methods or treatments applied. (3) Results: Summarize the article’s main findings. (4) Conclusions: Indicate the main conclusions or interpretations. The abstract should be an objective representation of the article and it must not contain results that are not presented and substantiated in the main text and should not exaggerate the main~conclusions.}
 
 % Keywords
-\keyword{停車場管理；車位分配；即時狀態；資訊系統；智慧停車}
+\keyword{keyword 1; keyword 2; keyword 3 (List three to ten pertinent keywords specific to the article; yet reasonably common within the subject discipline.)} 
+
+% The fields PACS, MSC, and JEL may be left empty or commented out if not applicable
+%\PACS{J0101}
+%\MSC{}
+%\JEL{}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% Only for the journal Diversity
+%\LSID{\url{http://}}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% Only for the journal Applied Sciences
+%\featuredapplication{Authors are encouraged to provide a concise description of the specific application or a potential application of the work. This section is not mandatory.}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% Only for the journal Data
+%\dataset{DOI number or link to the deposited data set if the data set is published separately. If the data set shall be published as a supplement to this paper, this field will be filled by the journal editors. In this case, please submit the data set as a supplement.}
+%\datasetlicense{License under which the data set is made available (CC0, CC-BY, CC-BY-SA, CC-BY-NC, etc.)}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% Only for the journal BioTech, Fishes, Neuroimaging and Toxins
+%\keycontribution{The breakthroughs or highlights of the manuscript. Authors can write one or two sentences to describe the most important part of the paper.}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% Only for the journal Encyclopedia
+%\encyclopediadef{For entry manuscripts only: please provide a brief overview of the entry title instead of an abstract.}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%% Different journals have different requirements. Please check the specific journal guidelines in the "Instructions for Authors" on the journal's official website.
+%\addhighlights{%
+%This is an optional section, the goal of which is to increase the discoverability and readability of the article via search engines and other scholars. Highlights should not be a copy of the abstract, but a simple overview allowing the reader to quickly and simply find out what the article is about and what can be cited from it. Each of these parts should be up to 2~bullet points.
+%\minisec{What are the main findings?}
+% \begin{itemize}[nosep]
+% \item First bullet.
+% \item Second bullet.
+% \end{itemize}
+%\minisec{What are the implications of the main findings?}
+% \begin{itemize}[nosep]
+% \item First bullet.
+% \item Second bullet.
+% \end{itemize}
+%}
+
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 \begin{document}
 \nolinenumbers
 
-\setcounter{section}{0}
-\tableofcontents
-\clearpage
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\setcounter{section}{-1} %% Remove this when starting to work on the template.
+\section{How to Use this Template}
 
-\section{緒論}
+The template details the sections that can be used in a manuscript. Note that the order and names of article sections may differ from the requirements of the journal (e.g., the positioning of the Materials and Methods section). Please check the instructions on the authors' page of the journal to verify the correct order and names. 
 
-停車場管理常因車位資訊更新不即時、人工引導效率不足及空間利用不均而造成進場等待與繞行。本專題設計停車場車位管理系統，整合使用者查詢、車位預約、入場紀錄、出場結算與管理者監控功能，目標是提供即時、可追蹤且易於維護的車位管理流程。
+Remove this paragraph and start section numbering with 1. For any questions, please contact the Editorial Office of the journal or \href{mailto:support@mdpi.com}{support@mdpi.com}. For LaTeX-related questions please contact \href{mailto:latex@mdpi.com}{latex@mdpi.com}.%\endnote{This is an endnote.} % To use endnotes, please un-comment \printendnotes below (before References). Only journal Laws uses \footnote.
 
-\subsection{研究目的}
-本研究之目的包括：建立即時車位狀態資料；提供使用者快速查詢與預約可用車位；記錄車輛進出場與停留時間；並提供管理者監控與統計功能，以改善停車場資源配置效率。
+% The order of the section titles is different for some journals. Please refer to the "Instructions for Authors” on the journal homepage.
 
-\subsection{系統範圍}
-系統主要包含前端介面、伺服器端應用程式、車位狀態資料庫及外部車位感測介面。第一階段以 Web 操作介面展示核心功能，後續可透過 API 連接閘門控制、車牌辨識與即時通知服務。
+\section{Introduction}
+
+The introduction should briefly place the study in a broad context and highlight why it is important. It should define the purpose of the work and its significance. The current state of the research field should be reviewed carefully and key publications cited. Please highlight controversial and diverging hypotheses when necessary. Finally, briefly mention the main aim of the work and highlight the principal conclusions. As far as possible, please keep the introduction comprehensible to scientists outside your particular field of research. Citing a journal paper \citep{ref-journal}.  Now citing a book reference \citep{ref-book1,ref-book2} or other reference types \citep{ref-unpublish,ref-url,ref-proceeding,ref-thesis}. For the following MDPI journals, author-date citation would be recommended: Administrative Sciences, AI in Education, Arts, Behavioral Sciences, Businesses, Catalogs, Commodities, Digital Economy, Econometrics, Economies, Education Sciences, European Journal of Investigation in Health, Psychology and Education, Family Sciences, Future Collections, Libraries, Archives, and Museums, Games, Genealogy, Governance \& Policy, Histories, Humanities, Humans, International Journal of Cognitive Sciences, International Journal of Financial Studies, Investment, Journal of Intelligence, Journal of Innovation, Journalism and Media, Journal of Risk and Financial Management, Journal of Strategic and Applied Marketing, Languages, Laws, Literature, Operations Management, Peace Studies, Project Management Horizons, Psychology International, Publications, Religions, Risks, Sustainable Banking and Finance, Trends in Science Education, Social Sciences, Tourism and Hospitality, Xmanagement,~Youth. 
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-\section{材料與方法}
+\section{Materials and Methods}
 
-本系統採用瀏覽器、伺服器及資料庫的三層架構。瀏覽器負責顯示車位地圖與操作介面；伺服器負責身份驗證、車位預約、進出場記錄及權限控制；資料庫保存車位編號、狀態、車牌、時戳與交易紀錄。
+The Materials and Methods should be described with sufficient detail to allow others to replicate and build on the published results. Please note that the publication of your manuscript implies that you must make all materials, data, computer code, and protocols associated with the publication available to readers. Please disclose at the submission stage any restrictions on the availability of materials or information. New methods and protocols should be described in detail while well-established methods can be briefly described and appropriately cited.
 
-\subsection{車位狀態設計}
-車位狀態可分為空置、占用、預約及維護中。預約成功後，系統設定預約時限；逾時未入場則釋放預約。車輛入場時，系統將狀態由空置或預約轉為占用；車輛離場時再將狀態恢復為空置。
+Research manuscripts reporting large datasets that are deposited in a publicly available database should specify where the data have been deposited and provide the relevant accession numbers. If the accession numbers have not yet been obtained at the time of submission, please state that they will be provided during review. They must be provided prior to publication.
 
-\subsection{資料處理流程}
-使用者送出查詢或預約要求後，伺服器檢查場區、車位狀態及權限；確認可用後啟動交易並寫入資料庫。進出場記錄使用時間戳，便於計算停留時間及產生統計報表。
+Interventionary studies involving animals or humans, and other studies that require ethical approval, must list the authority that provided approval and the corresponding ethical approval code.
+
+In this section, where applicable, authors are required to disclose details of how generative artificial intelligence (GenAI) has been used in this paper (e.g., to generate text, data, or graphics, or to assist in study design, data collection, analysis, or interpretation). The use of GenAI for superficial text editing (e.g., grammar, spelling, punctuation, and formatting) does not need to be declared.
 
 \begin{quote}
-系統核心原則：資料庫內只保留唯一有效狀態，所有狀態變更均透過伺服器端交易處理。
+This is an example of a quote.
 \end{quote}
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-\section{結果與系統實作}
+\section{Results}
 
-\subsection{功能模組}
-實作內容包含車位查詢、預約管理、入場登記、離場結算及管理後台。一般使用者可查看空位數量並選擇車位；管理者可依車位編號、狀態及時戳進行查詢。
+This section may be divided by subheadings. It should provide a concise and precise description of the experimental results, their interpretation, and the experimental conclusions that can be drawn.
 
+\subsection{Subsection}
+\subsubsection{Subsubsection}
+
+Bulleted lists look like this:
 \begin{itemize}
-\item 即時顯示可用、占用及預約車位；
-\item 記錄車輛進出場時間與停留時數；
-\item 防止重複預約或重複占用；
-\item 提供管理者統計與異常車位排除功能。
+\item	First bullet;
+\item	Second bullet;
+\item	Third bullet.
 \end{itemize}
 
-\subsection{車位狀態更新程式範例}
+Numbered lists can be added as follows:
+\begin{enumerate}
+\item	First item; 
+\item	Second item;
+\item	Third item.
+\end{enumerate}
 
-\begin{lstlisting}[style=tkuCode,language=Java,caption={車位狀態更新範例},label={lst:parking}]
-public boolean reserveParkingSlot(ParkingSlot slot) {
-    if (slot.getStatus() == ParkingStatus.AVAILABLE) {
-        slot.setStatus(ParkingStatus.RESERVED);
-        slot.setReservedAt(LocalDateTime.now());
-        parkingRepository.save(slot);
-        return true;
-    }
-    return false;
-}
-\end{lstlisting}
+The text continues here.
 
-程式碼位於清單~\ref{lst:parking}，示範伺服器端處理預約的基本邏輯。實際部署時應使用資料庫交易與樂觀鎖定，避免兩位使用者同時預約同一車位。
+\subsection{Figures, Tables and Schemes}
 
-\subsection{市場焦點資料表}
+All figures and tables should be cited in the main text as Figure~\ref{fig1}, Table~\ref{tab1}, etc.
 
-\begin{table}[H]
+\begin{figure}[H]
+\includegraphics[width=8.0 cm]{Definitions/logo-tku.pdf}
+\caption{This is a figure. Schemes follow the same formatting.\label{fig1}}
+\end{figure}   
+\unskip
+
+\begin{table}[H] 
+%\small % Change table font size
 \caption{市場焦點\label{tab1}}
 \begin{tabularx}{\textwidth}{CCCCC}
 \toprule
@@ -195,17 +231,117 @@ public boolean reserveParkingSlot(ParkingSlot slot) {
 \end{tabularx}
 \end{table}
 
+The text continues here (Figure~\ref{fig2} and Table~\ref{tab2}).
+
+% Example of a figure that spans the whole page width and with subfigures. The same concept works for tables, too.
+\begin{figure}[H]
+\begin{adjustwidth}{-\extralength}{0cm}
+\centering
+\subfloat[\centering]{\includegraphics[width=6.5cm]{Definitions/logo-tku.pdf}}
+%\hfill
+\subfloat[\centering]{\includegraphics[width=6.5cm]{Definitions/logo-tku.pdf}}\\
+\subfloat[\centering]{\includegraphics[width=6.5cm]{Definitions/logo-tku.pdf}}
+%\hfill
+\subfloat[\centering]{\includegraphics[width=6.5cm]{Definitions/logo-tku.pdf}}
+\end{adjustwidth}
+\caption{This is a wide figure. Schemes follow the same formatting. If there are multiple panels, they should be listed as follows: (\textbf{a}) Description of what is contained in the first panel. (\textbf{b}) Description of what is contained in the second panel. (\textbf{c}) Description of what is contained in the third panel. (\textbf{d})~Description of what is contained in the fourth panel. Figures should be placed in the main text near the first time they are cited.\label{fig2}}
+\end{figure} 
+
+\begin{table}[H]
+\caption{This is a wide table. Tables should be placed in the main text near the first time they are~cited.\label{tab2}}
+	\begin{adjustwidth}{-\extralength}{0cm}
+		\begin{tabularx}{\fulllength}{CCCC}
+			\toprule
+			\textbf{Title 1}	& \textbf{Title 2}	& \textbf{Title 3}     & \textbf{Title 4}\\
+			\midrule
+\multirow[m]{3}{*}{Entry 1 *}	& Data			& Data			& Data\\
+			  	                   & Data			& Data			& Data\\
+			             	      & Data			& Data			& Data\\
+                   \midrule
+\multirow[m]{3}{*}{Entry 2}    & Data			& Data			& Data\\
+			  	                  & Data			& Data			& Data\\
+			             	     & Data			& Data			& Data\\
+			\bottomrule
+		\end{tabularx}
+	\end{adjustwidth}
+\tablefooter{* Tables may have a footer.}
+\end{table}
+
+%\begin{listing}[H]
+%\caption{Title of the listing}
+%\rule{\columnwidth}{1pt}
+%\raggedright Text of the listing. In font size footnotesize, small, or normalsize. Preferred format: left aligned and single spaced. Preferred border format: top border line and bottom border line.
+%\rule{\columnwidth}{1pt}
+%\end{listing}
+
+Text.
+
+Text.
+
+\subsection{Formatting of Mathematical Components}
+
+This is example 1 of an equation:
+\begin{equation}
+a = 1,
+\end{equation}
+the text following an equation need not be a new paragraph if it continues a sentence. Please punctuate equations as regular text.
+
+This is example 2 of an equation:
+\begin{adjustwidth}{-\extralength}{0cm}
+\begin{equation}
+a = b + c + d + e + f + g + h + i + j + k + l + m + n + o + p + q + r + s + t + u + v + w + x + y + z
+\end{equation}
+\end{adjustwidth}
+
+If the text following an equation starts a new sentence, it should be a new paragraph. Please punctuate equations as regular text.
+
+%% Example of a page in landscape format (with table and table footnote).
+%\startlandscape
+%\begin{table}[H] %% Table in wide page
+%\caption{This is a very wide table.\label{tab3}}
+%	\begin{tabularx}{\textwidth}{CCCC}
+%		\toprule
+%		\textbf{Title 1}	& \textbf{Title 2}	& \textbf{Title 3}	& \textbf{Title 4}\\
+%		\midrule
+%		Entry 1		& Data			& Data			& This cell has some longer content that runs over two lines.\\
+%		Entry 2		& Data			& Data			& Data\textsuperscript{1}\\
+%		\bottomrule
+%	\end{tabularx}
+%	\begin{adjustwidth}{+\extralength}{0cm}
+%     \tablefooter{\textsuperscript{1} This is a table footnote.}
+%	\end{adjustwidth}
+%\end{table}
+%\finishlandscape
+
+Theorem-type environments (including propositions, lemmas, corollaries, etc.) can be formatted as follows:
+%% Example of a theorem:
+\begin{Theorem}
+Example text of a theorem. Theorems, propositions, lemmas, etc., should be numbered sequentially (i.e., Proposition 2 follows Theorem 1). Examples or Remarks use the same formatting, but should be numbered separately, so a document may contain Theorem 1, Remark 1 and Example~1.
+\end{Theorem}
+
+The text continues here. Proofs must be formatted as follows:
+
+%% Example of a proof:
+\begin{proof}[Proof of Theorem 1]
+Text of the proof. Note that the phrase ``of Theorem 1” is optional if it is clear which theorem is being referred to. Always finish a proof with the following symbol.
+\end{proof}
+
+The text continues here.
+
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-\section{討論}
+\section{Discussion}
 
-本系統可減少使用者手動尋找車位的時間，並讓管理者掌握即時場區狀態。與人工紀錄或純計數方式相比，自動化狀態更新可降低資料遺漏與重複操作；但感測設備故障、訊號延遲及車牌辨識誤差仍可能影響準確度。
-
-未來可加入車位偵測感測器、車牌辨識、行動裝置推播及車位費用自動計算。此外，系統可透過歷史停車資料分析尖峰時段，協助管理者調整空間配置與定價策略。
+Authors should discuss the results and how they can be interpreted from the perspective of previous studies and of the working hypotheses. The findings and their implications should be discussed in the broadest context possible. Future research directions may also be highlighted.
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-\section{結論}
+\section{Conclusions}
 
-停車場車位管理系統可整合車位查詢、預約、進出場紀錄與後台管理，提升停車資源利用效率。系統應採用唯一狀態管理及資料庫交易，以確保資料一致性。後續可結合硬體感測與雲端服務，建立更完整的智慧停車管理平台。
+This section is not mandatory but can be added to the manuscript if the discussion is unusually long or complex.
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\section{Patents}
+
+This section is not mandatory but may be added if there are patents resulting from the work reported in this manuscript.
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 \vspace{6pt} 
